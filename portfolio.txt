@@ -1,0 +1,12 @@
+Name: Izaz Akbar
+
+Skills:
+Python, Java, Flutter, Data Entry, Office Work
+
+Experience:
+Computer Operator at FBR
+Office Assistant at Hostel
+
+Projects:
+ATM Machine System in Python
+Flutter Basic Apps
